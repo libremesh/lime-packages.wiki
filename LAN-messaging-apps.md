@@ -58,3 +58,11 @@ Previously mentioned on [this thread](https://lists.libremesh.org/pipermail/lime
 - functions: 
 - stability/usability: 
 - website: 
+
+# Tox
+- platform: Android, iOS, Linux, Windows, Mac, FreeBSD
+- LAN peer auto-discovery: maybe? [LAN discovery thread](https://github.com/TokTok/c-toxcore/issues/239)
+- functions: chat, file transfers, audio/video calling, desktop sharing (both as video and inline screenshots), text group chats with audio groups
+- stability/usability: [no real offline messaging yet](https://wiki.tox.chat/users/faq#real_offline_messaging), how does it affect phone battery life?
+- website: https://tox.chat/
+- notes: 
