@@ -10,7 +10,7 @@ Previously mentioned on [this thread](https://lists.libremesh.org/pipermail/lime
 - website: 
 - other notes:
 
-# Ring, https://ring.cx/
+# Ring
 - platform: 
 - LAN peer auto-discovery: 
 - functions: 
