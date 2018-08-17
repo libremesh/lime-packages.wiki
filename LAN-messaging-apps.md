@@ -1,4 +1,4 @@
-What p2p apps do we know of that work on computers and/or cell phones that can do chat (asynchronous?), calls, and/or file sharing on the LAN? Peer auto-discovery is optional? This is starting as a list based on our needs, inspired by and simpler than the charts at https://secushare.org/comparison. This page grew from [this thread](https://lists.libremesh.org/pipermail/lime-users/2018-February/001091.html). Maybe someone can make a chart based on this info.
+What p2p apps do we know of that work on computers and/or cell phones that can do chat (asynchronous?), calls, and/or file sharing on the LAN? Peer auto-discovery is optional? By p2p I mean that I install the app on two phones and now they can communicate, without installing an always-on server anywhere. We could also list server-dependent apps if that server can be installed on a router running LibreMesh. This is starting as a list based on our needs, inspired by and simpler than the charts at https://secushare.org/comparison. This page grew from [this thread](https://lists.libremesh.org/pipermail/lime-users/2018-February/001091.html). Maybe someone can make a chart based on this info.
 
 # RetroShare
 - platform: 
@@ -64,3 +64,10 @@ What p2p apps do we know of that work on computers and/or cell phones that can d
 - stability/usability: [no real offline messaging yet](https://wiki.tox.chat/users/faq#real_offline_messaging), how does it affect phone battery life?
 - website: https://tox.chat/
 - notes: 
+
+# Twisted
+- platform: LibreMesh/OpenWRT
+- LAN peer auto-discovery: 
+- functions: 
+- stability/usability: I don't know if this is actually a useful thing. It's on the list of search results for "chat" in the LibreMesh package database.
+- website: 
