@@ -1,6 +1,4 @@
-What p2p apps do we know of that work on computers and/or cell phones that can do chat (asynchronous?), calls, and/or file sharing on the LAN? Peer auto-discovery is optional? This is starting as a list based on our needs, inspired by and simpler than the charts at https://secushare.org/comparison.
-
-Previously mentioned on [this thread](https://lists.libremesh.org/pipermail/lime-users/2018-February/001091.html):
+What p2p apps do we know of that work on computers and/or cell phones that can do chat (asynchronous?), calls, and/or file sharing on the LAN? Peer auto-discovery is optional? This is starting as a list based on our needs, inspired by and simpler than the charts at https://secushare.org/comparison. This page grew from [this thread](https://lists.libremesh.org/pipermail/lime-users/2018-February/001091.html). Maybe someone can make a chart based on this info.
 
 # RetroShare
 - platform: 
