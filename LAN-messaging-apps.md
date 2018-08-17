@@ -5,6 +5,7 @@ What p2p apps do we know of that work on computers and/or cell phones that can d
 - LAN peer auto-discovery: 
 - functions: 
 - stability/usability: 
+- languages of user interface: 
 - website: 
 - other notes:
 
@@ -13,6 +14,7 @@ What p2p apps do we know of that work on computers and/or cell phones that can d
 - LAN peer auto-discovery: 
 - functions: 
 - stability/usability: 
+- languages of user interface: 
 - website: https://ring.cx/
 
 # Briar
@@ -20,6 +22,7 @@ What p2p apps do we know of that work on computers and/or cell phones that can d
 - LAN peer auto-discovery: no, initial connection face-to-face
 - functions: text chat
 - stability/usability: 
+- languages of user interface: 
 - website: https://briarproject.org/
 
 # Scuttlebutt / Patchwork / Patchbay
@@ -27,6 +30,7 @@ What p2p apps do we know of that work on computers and/or cell phones that can d
 - LAN peer auto-discovery: 
 - functions: 
 - stability/usability: 
+- languages of user interface: 
 - website: www.scuttlebutt.nz
 
 # Bitmessage
@@ -34,6 +38,7 @@ What p2p apps do we know of that work on computers and/or cell phones that can d
 - LAN peer auto-discovery: 
 - functions: 
 - stability/usability: 
+- languages of user interface: 
 - website: 
 
 # ZeroNet
@@ -41,6 +46,7 @@ What p2p apps do we know of that work on computers and/or cell phones that can d
 - LAN peer auto-discovery: 
 - functions: 
 - stability/usability: 
+- languages of user interface: 
 - website: 
 
 # KouChat
@@ -48,6 +54,7 @@ What p2p apps do we know of that work on computers and/or cell phones that can d
 - LAN peer auto-discovery: yes
 - functions: synchronous text messaging, file sending
 - stability/usability: some messages get dropped, otherwise very simple and easy
+- languages of user interface: 
 - website: 
 
 # WiFi Walkie Talkie
@@ -55,6 +62,7 @@ What p2p apps do we know of that work on computers and/or cell phones that can d
 - LAN peer auto-discovery: 
 - functions: 
 - stability/usability: 
+- languages of user interface: 
 - website: 
 
 # Tox
@@ -62,12 +70,22 @@ What p2p apps do we know of that work on computers and/or cell phones that can d
 - LAN peer auto-discovery: maybe? [LAN discovery thread](https://github.com/TokTok/c-toxcore/issues/239)
 - functions: chat, file transfers, audio/video calling, desktop sharing (both as video and inline screenshots), text group chats with audio groups
 - stability/usability: [no real offline messaging yet](https://wiki.tox.chat/users/faq#real_offline_messaging), how does it affect phone battery life?
+- languages of user interface: 
 - website: https://tox.chat/
 - notes: 
+
+# Cabal
+- platform: Android, iOS, desktop via Electron
+- LAN peer auto-discovery: 
+- functions: LAN and internet, text chat, channels
+- stability/usability: 
+- languages of user interface: 
+- website: https://cabal-club.github.io/
 
 # Twisted
 - platform: LibreMesh/OpenWRT
 - LAN peer auto-discovery: 
 - functions: 
 - stability/usability: I don't know if this is actually a useful thing. It's on the list of search results for "chat" in the LibreMesh package database.
+- languages of user interface: 
 - website: 
