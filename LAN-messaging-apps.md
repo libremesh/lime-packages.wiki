@@ -19,7 +19,7 @@ What p2p apps do we know of that work on computers and/or cell phones that can d
 
 # Briar
 - platform: Android
-- LAN peer auto-discovery: no, initial connection face-to-face
+- LAN peer auto-discovery: no, initial connection face-to-face scanning QR codes
 - functions: text chat
 - stability/usability: 
 - languages of user interface: 
@@ -78,9 +78,17 @@ What p2p apps do we know of that work on computers and/or cell phones that can d
 - platform: Android, iOS, desktop via Electron
 - LAN peer auto-discovery: 
 - functions: LAN and internet, text chat, channels
-- stability/usability: 
+- stability/usability: doesn't work on my phone
 - languages of user interface: 
 - website: https://cabal-club.github.io/
+
+# Meshenger (by Freifunk)
+- platform: Android
+- LAN peer auto-discovery: no. Contact setup by scanning QR code.
+- functions: audio and video chat via WebRTC, no text chat, LAN only no internet
+- stability/usability: 
+- languages of user interface: English, German, French
+- website: https://github.com/dakhnod/Meshenger
 
 # Twisted
 - platform: LibreMesh/OpenWRT
