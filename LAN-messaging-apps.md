@@ -100,4 +100,4 @@ What p2p apps do we know of that work on computers and/or cell phones that can d
 
 # Wind
 Launched in May 2018, in alpha as of September 2018. 
-- website: https://github.com/guardianproject/wind
+- website: https://github.com/guardianproject/wind and https://guardianproject.info/wind/code/
