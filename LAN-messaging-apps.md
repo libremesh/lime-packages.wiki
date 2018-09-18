@@ -97,3 +97,7 @@ What p2p apps do we know of that work on computers and/or cell phones that can d
 - stability/usability: I don't know if this is actually a useful thing. It's on the list of search results for "chat" in the LibreMesh package database.
 - languages of user interface: 
 - website: 
+
+# Wind
+Launched in May 2018, in alpha as of September 2018. 
+- website: https://github.com/guardianproject/wind
